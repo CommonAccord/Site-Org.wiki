@@ -9,7 +9,7 @@
 	a. find the path to the repository:
 		- reveal it into GitHub
 		- right-click --> info to find the path
-	sudo ln -s /path/to/the/repository /Library/WebServer/Documents/
+	sudo ln -s /path/to/the/repository /Library/WebServer/Documents/commonaccord
 5. activate php on your webserver
 	a. sudo nano /etc/apache2/httpd.conf
 	b. Use “control” + “w” to search and search for ‘php’ this will land you on the right line then uncomment the line (remove the #):
