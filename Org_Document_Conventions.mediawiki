@@ -4,10 +4,10 @@ But we (royal) have developed some conventions, and we need to adapt to some oth
 
 ==Foreward - things we should Adopt==
 
-# Address information - this information already exists and we should only interface rather than reinvent.
-#* OpenStreetMap?  Google?  Post Offices?  ... LMK (royal)
-# Party information - same.  With one caveat - to the extent that we need to enable the full complement of ways that people use names in documents, letters, other languages, formats, etc., we need great granularity.  Does anyone know of such a system?
-# Deal term codifications.  Many sectors of business have their own vocabularies.  
+* Address information - this information already exists and we should only interface rather than reinvent.
+** OpenStreetMap?  Google?  Post Offices?  ... LMK (royal)
+* Party information - same.  With one caveat - to the extent that we need to enable the full complement of ways that people use names in documents, letters, other languages, formats, etc., we need great granularity.  Does anyone know of such a system?
+* Deal term codifications.  Many sectors of business have their own vocabularies.  
 
 Note that most differences of vocabulary can be bridged by any of a couple of methods, either in the interface or internally to CommonAccord.
 ==Org Conventions==
