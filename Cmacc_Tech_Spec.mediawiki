@@ -10,9 +10,12 @@ Cmacc is system of lists that organize strings of text and other data into objec
 # "Render" means to start with a Key - to "expand" the Plugs in the corresponding Value.
 ## recursively
 ## replacing the Plug (and "{}") with the Value of "<u>the first</u>" matching Key in the NameSpace of the List.
-# The "NameSpace" of a List is the Pairs in the List, plus the Pairs in any List referenced as a Value of a Pair in the List. (When List1 has a Pair that references List2, the Pair is expanded <i>vertically</u> by pasting the contents of List2 <i>at the bottom</i> of List1.
+# The "NameSpace" of a List is the Pairs in the List, plus the Pairs in any List referenced as a Value of a Pair. (When List1 has a Pair that references List2, the Pair is expanded <i>vertically</u> by pasting the contents of List2 <i>at the bottom</i> of List1.
 #* If a referenced List2 has a Pair that references a List (List2.1) then it is expanded, recursively (depth first).  This expansion (like expansion of {Plugs}, must be "lazy," i.e., done only if needed. 
 # "The first" means that we read a List from the top.
+# When a Pair references a List, the Key is "prefixed" to the referenced List.
+#* The Keys in the referenced List are prefixed with the Key, and the Plugs in the Values of the referenced List are prefixed.
+#* DePrefixing:  In rendering, if a prefixed Plug finds no matching Key, the prefix will be peeled off and try again.  Where there is nested prefixing - the right-most prefix is peeled off first, then the next-rightest prefix.
 * - - - - 
 
 # String Values are often in HTML, a good fit for rendering that is presented in a browser.   But can be in any markup language.  HTML has some very nice properties (e.g., correctly nesting lists) that some other markup languages do not.
