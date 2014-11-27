@@ -9,5 +9,5 @@ Cmacc is system of lists that organize data.
 # "Plug" is a string that begins with "{" and ends with "}".  
 # "Render" means to start with a Key - to "expand" the Plugs in the corresponding Value.
 ## recursively
-## looking for the matching Key in the NameSpace of the List the Pair is in.
+## replacing the Plug (and "{}") with the Value of <u>the first</u> matching Key in the NameSpace of the List.
    
