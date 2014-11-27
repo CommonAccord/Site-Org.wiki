@@ -11,7 +11,7 @@ Cmacc is system of lists that organize strings of text and other data into objec
 ## recursively
 ## replacing the Plug (and "{}") with the Value of "<u>the first</u>" matching Key in the NameSpace of the List.
 # The "NameSpace" of a List is the Pairs in the List, plus the Pairs in any List referenced as a Value of a Pair. #* When List1 has a Pair that references List2, the Pair is expanded <i>vertically</i> by pasting the contents of List2 <i>at the bottom</i> of List1.
-#* If a referenced List2 has a Pair that references a List (List2.1) then it is expanded, recursively (depth first).  This expansion (like expansion of {Plugs}, must be "lazy," i.e., done only if needed. 
+#* If a referenced List2 has a Pair that references a List (List2.1) then it is expanded, recursively (depth first).  #* Expansion, both of Plugs (horizontal expansion) and referenced Lists (vertical expansion), must be "lazy," i.e., done only if needed. Circular references among Lists is valid.  Circular references among Plugs are not valid. 
 # "The first" means that we read a List from the top.
 # When a Pair references a List, the Key is "prefixed" to the referenced List.
 #* The Keys in the referenced List are prefixed with the Key, and the Plugs in the Values of the referenced List are prefixed.
