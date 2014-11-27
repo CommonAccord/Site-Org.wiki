@@ -1,4 +1,4 @@
-Cmacc is system of lists that organize data.
+Cmacc is system of lists that organize strings of text and other data into objects in a graph.  An important use is to render a document from components. 
 
 # "List" is an ordered list of "Pairs."
 # "Pair" is a pair of Key/Values.
