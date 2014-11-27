@@ -2,6 +2,12 @@ Cmacc is system of lists that organize data.
 
 # "List" is an ordered list of "Pairs."
 # "Pair" is a pair of Key/Values.
-#* e.g. Price=$500.00
 #* The Value can be a string of text OR the identifier of another List.
-  
+#* e.g. Price=$500.00
+#* e.g. Seller.=[Acme_Inc]
+# A text Value can contain a Plug.
+# "Plug" is a string that begins with "{" and ends with "}".  
+# "Render" means to start with a Key - to "expand" the Plugs in the corresponding Value.
+## recursively
+## looking for the matching Key in the NameSpace of the List the Pair is in.
+   
