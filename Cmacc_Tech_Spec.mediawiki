@@ -13,6 +13,15 @@ Cmacc is system of lists that organize strings of text and other data into objec
 * - - - - 
 
 # String Values are often in HTML, a good fit for rendering that is presented in a browser.   But can be in any markup language.  HTML has some very nice properties (e.g., correctly nesting lists) that some other markup languages do not.
+# The "object model," which has "multiple inheritance" can be used for structuring ideas that are not strictly text presentation.  So configuration parameters can be handled that way. 
+# At a deeper level, many surrounding things can also be done in the model.  Indexing can be done as Lists that list other Lists.  Same with file systems (which therefore become non-exclusive).  Cmacc is a graph.
+# Implementations
+#* In the Prima - flat file.
+#* In JSON - with nesting.
+#* In the browser - doing rendering on the client allows complete distribution of resources.  A conforming List at any URL can be a resource.
+#* In the blockchain.
+#* In OpenID Connect.
+#* In a graph database.  See ... [http://gist.neo4j.org/?github-HazardJ%2Fgists%2F%2FDoc_Graph_As_Lists.adoc Doc Graph].
 
 
 
