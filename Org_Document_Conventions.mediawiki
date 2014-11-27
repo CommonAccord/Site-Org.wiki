@@ -16,7 +16,7 @@ Remember that all of these are conventions, and have no syntactic meaning.  They
 
 * Agt  - is shorthand for Agreement
 * Cl - is sometimes used to mean a clause.  A clause is less than a full sentence.  Notably a clause that begins with a capital letter.  cl can mean a clause that does not begin with a capital letter (starts in the middle of a sentence).
-Cmacc - means the CommonAccord data model.  The "List, Key, Value, Render" stuff.  Even when used for something else.
+* Cmacc - means the CommonAccord data model.  The "List, Key, Value, Render" stuff.  Even when used for something else.
 * Library - is a List name for a set of resources. 
 * Org - means the CommonAccord content - the <u>use</u> of Cmacc to codify law.  
 * Sec  - is short for Section.  In its canonical sense, it means a document Section composed of title (Ti) and text (sec).  We over-use it to also include some other strings of text in a document, since it is easy to remember and the point is more or less that we need some blob of text. 
