@@ -1,6 +1,8 @@
+
+
 1. install Git
-2. clone the repository at :  https://github.com/CommonAccord/commonaccord.git
-3. Run local webserver
+2. clone the repository from :  https://github.com/CommonAccord/Org.git
+3. Run local webserver (MacOS)
 	a. open System Preferences --> Sharing --> Web Sharing
 	b. if there is no "Web Sharing" option, you have to activate it manually
 		open Terminal and type:  sudo apachectl start
