@@ -7,4 +7,6 @@ The discussion can be catalyzed by working on a model privacy policy, in source 
 
 To that end, there are some materials at:  [Cm/Org](https://github.com/CommonAccord/Org/tree/master/Doc/01/Agt/Type/Web/Privacy) and [Cm.Org](http://commonaccord.org/index.php?action=list&file=/01/Agt/Type/Web/Privacy/).
 
+It ties in with, and can be addressed with the same methods as [patient Consents](http://commonaccord.org/index.php?action=list&file=/GenomicsAndHealth/REWG/Demo/) 
+
  
