@@ -7,6 +7,7 @@ The discussion can be catalyzed by working on a model privacy policy, in source 
 * Benefit from group knowledge, continuous improvement, etc.  The benefits of collaboration.
 * Dovetail the plethora of use-cases and legal regimes.
 * Create a target for the apposition of views of regulators, advocates and other constituencies.
+
 Facilitated by working on actual text - and the tools of git, GitHub and CmA.Org. 
 
 To that end, there are some materials at:  [CmA/Org](https://github.com/CommonAccord/Org/tree/master/Doc/01/Agt/Type/Web/Privacy) and [CmA.Org](http://commonaccord.org/index.php?action=list&file=/01/Agt/Type/Web/Privacy/).
