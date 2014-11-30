@@ -3,7 +3,7 @@
 It is easy to underestimate the importance of the issue, because so many people are so casual about it.  But good practices and compliance are a significant concern for folks who deal with the information.  Misunderstandings can get companies in trouble.  National and cultural laws and expectations vary.  Expectations are evolving.  Issues get "adjudicated" in the press.  Compliance is a major worry and inhibiting factor in medical research.  Not really something that a company can solve by itself.
 
 
-The discussion can be catalyzed by working on a model privacy policy, in source format.  The idea is to create an immediately useful resource for companies (especially smaller ones) to pull and fork their privacy policies like they fork software. To:
+The discussion can be catalyzed by working on a model privacy policy, in source format.  The idea is to create an immediately useful resource for companies (especially smaller ones) to pull and fork their privacy policies like they fork software.
 * Benefit from group knowledge, continuous improvement, etc.  The benefits of collaboration.
 * Dovetail the plethora of use-cases and legal regimes.
 * Create a target for the apposition of views of regulators, advocates and other constituencies.
