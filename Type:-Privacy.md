@@ -5,6 +5,6 @@ It is easy to underestimate the importance of the issue, because so many people 
 
 The discussion can be catalyzed by working on a model privacy policy, in source format.  The idea is to create an immediately useful resource for companies (especially smaller ones) to pull and fork their privacy policy like they fork software.  And at the same time to create a target for the apposition of views about privacy - facilitated by working on actual text - and by the collaboration tools of git, GitHub and CmOrg. 
 
-To that end, there are some materials at:  [GH.CmOrg](http://github.com/commonaccord/org/01/Agt/Type/Web/Privacy/) and [CmOrg](http://commonaccord.org/index.php?action=list&file=/01/Agt/Type/Web/Privacy/).
+To that end, there are some materials at:  [GH.CmOrg](https://github.com/CommonAccord/Org/tree/master/Doc/01/Agt/Type/Web/Privacy) and [CmOrg](http://commonaccord.org/index.php?action=list&file=/01/Agt/Type/Web/Privacy/).
 
  
