@@ -14,7 +14,7 @@ Made real by working on actual policies (running code) and the tools of git, Git
 As a start:
 
 * There are some materials at:  [GitHub/CmA](https://github.com/CommonAccord/Org/tree/master/Doc/01/Agt/Type/Web/Privacy) and [CmA.Org](http://commonaccord.org/index.php?action=list&file=/01/Agt/Type/Web/Privacy/).
-* We could start with an outline, and populate it with alternatives - [CmA.Org](http://www.commonaccord.org/index.php?action=source&file=./01/Agt/Type/Web/Privacy/Common/Form_T01_V01)
+* An outline of the issues, suggesting a taxonomy - [CmA.Org](http://www.commonaccord.org/index.php?action=source&file=./01/Agt/Type/Web/Privacy/Common/Form_T01_V01)
 * It ties in with, and can be addressed with the same methods as [patient Consents](http://commonaccord.org/index.php?action=list&file=/GenomicsAndHealth/REWG/Demo/)
 
 This is an experiment in making "law" like software is made - by opt-in, iteration, forking and merging. 
