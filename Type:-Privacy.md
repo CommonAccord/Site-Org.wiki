@@ -5,8 +5,8 @@ It is easy to underestimate the importance of the issue, because so many people 
 The discussion can be catalyzed by working on a model privacy policy, in source format.  The idea is:
 
 * An immediately useful resource for companies (especially smaller ones).
-* Rapid communication of policies to users (links to the shared materials and diff).
-* A target for the apposition of views of regulators, advocates and other constituencies.
+* Rapid communication of policies to users (what is promised or not promised, what the community thinks of these promises).
+* A target for the apposition of views of regulators, advocates, users and other constituencies.
 * Group knowledge, continuous improvement, etc.
 * Dovetail the plethora of use-cases and legal regimes (legal interoperability).
 
