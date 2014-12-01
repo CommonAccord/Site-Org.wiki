@@ -7,7 +7,7 @@ The discussion can be catalyzed by working on a model privacy policy, in source 
 * An immediately useful resource for companies (especially smaller ones).
 * Rapid communication of policies to users (what is promised or not promised, what the community thinks of these promises).
 * A target for the apposition of views of regulators, advocates, users and other constituencies.
-* Group knowledge, continuous improvement, etc.
+* Group knowledge, continuous improvement.
 * Dovetail the plethora of use-cases and legal regimes (legal interoperability).
 
 Made real by working on actual policies (running code) and the tools of git, GitHub and CmA.Org. 
