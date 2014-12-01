@@ -3,7 +3,7 @@ This repurposes an email chat with a smart lawyer-to-be.
 Please sign up for an account on github. Then I can invite you to either edit stuff on our version - or - a few more steps but those steps are along the path of enlightenment - you can fork the repo, make changes and ask us to integrate them into the core (a “pull request”  - a request that we pull your improvements into our repo).  
 
 
-Awesome, thanks Jim. I really need to learn the mechanics of how GitHub works. I know my friend has an interest in Open Source and Law as well -- I'm going to loop him in here as a placeholder for a future conversation / session we should have where you just walk through Git with us to show us how it works <b>(although I know you're not an expert -- perhaps you too could rope someone in?</b> Maybe we can do this in January when exams are over, haha).
+Awesome, thanks Jim. I really need to learn the mechanics of how GitHub works. I know my friend has an interest in Open Source and Law as well -- I'm going to loop him in here as a placeholder for a future conversation / session we should have where you just walk through Git with us to show us how it works <b>(although I know you're not an expert -- perhaps you too could rope someone in?)</b> Maybe we can do this in January when exams are over, haha.
 
 
 ** How Does Stuff Stay Confidential?
