@@ -1,4 +1,4 @@
-The core of CommonAccord is shared materials.  Much of legal boilerplate is public - the proponents use it repeatedly and make neither proprietary nor confidentiality claim.  
+The core of CommonAccord is shared materials.  Much of legal boilerplate is public - proponents use it repeatedly and make neither proprietary nor confidentiality claim.  By being shared and reused, it gets better and better understood.  That is the essence of law. 
 
 But of course, the <b>fact</b> that they have an agreement with some other person, and the deal points, and particular provisions of the agreement, may be highly confidential.  The line between private and public is complex, shifting and relative.  How do we handle this in CommonAccord?
 
