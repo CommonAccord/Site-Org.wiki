@@ -1,6 +1,6 @@
 The core of CommonAccord is shared materials.  Much of legal boilerplate is public - proponents use it repeatedly and make neither proprietary nor confidentiality claim.  By being shared and reused, it gets better, and better understood.  That is the essence of law. 
 
-But of course, the <b>fact</b> that they have an agreement with some other person, and the deal points, and particular provisions of the agreement, may be highly confidential.  The line between private and public is complex, shifting and relative.  How do we handle this in CommonAccord?
+But of course, the <b>fact</b> that one person has an agreement with some other person, the deal points, particular provisions of the agreement and the volleys in the discussion, may be highly confidential.  The line between private and public is complex, shifting and relative.  How do we handle this in CommonAccord?
 
 Git provides one solution, and probably provides it in a few different ways.  One way is to have separate folders under "Doc/" - for the public stuff and for your private stuff.  We show that in primitive form at https://github.com/HazardJ/zed.  There we have a (tiny) doc that I sync to my instance, but is not synced to the CommonAccord/Org instance.  This is done with a git function called gitignore.  Even though I have a folder called /Doc/zed/, when syncing to the main repo, git will ignore it.
 
