@@ -9,7 +9,7 @@ The discussion can be catalyzed by working on a model privacy policy, in source 
 * Benefit from group knowledge, continuous improvement, etc.
 * Dovetail the plethora of use-cases and legal regimes.
 
-Made real by working on actual text (running code) and the tools of git, GitHub and CmA.Org. 
+Made real by working on actual policies (running code) and the tools of git, GitHub and CmA.Org. 
 
 As a start:
 
