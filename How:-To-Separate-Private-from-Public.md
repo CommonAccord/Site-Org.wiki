@@ -6,6 +6,6 @@ Git provides one solution, and probably provides it in a few different ways.  On
 
 Of course, this means that I need a separate git sync profile for each slice of privileges I operate.  Undoubted there is a better solution than this in git.  LMK. 
 
-Beyond git - it is the domain of the OpenID Connect and other rights management systems.  Of course, you could go back to email transfers, by pasting the text into the message.  As clumsy and risky as that may be, it beats attaching an entire doc to an email, as we often do now. 
+Beyond git - it is the domain of the OpenID Connect and other rights management systems.  Of course, you could go back to email transfers, by pasting the text into the message.  As clumsy and risky as that may be, it beats attaching an entire doc to an email, as many of us do now. 
  
  
