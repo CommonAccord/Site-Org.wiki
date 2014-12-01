@@ -10,11 +10,11 @@ The discussion can be catalyzed by working on a model privacy policy, in source 
 
 Made real by working on actual text - and the tools of git, GitHub and CmA.Org. 
 
-To that end, there are some materials at:  [CmA/Org](https://github.com/CommonAccord/Org/tree/master/Doc/01/Agt/Type/Web/Privacy) and [CmA.Org](http://commonaccord.org/index.php?action=list&file=/01/Agt/Type/Web/Privacy/).
+As a start:
 
-We could start with an outline, and populate it with alternatives - [CmA.Org](http://www.commonaccord.org/index.php?action=source&file=./01/Agt/Type/Web/Privacy/Common/Form_T01_V01)
-
-It ties in with, and can be addressed with the same methods as [patient Consents](http://commonaccord.org/index.php?action=list&file=/GenomicsAndHealth/REWG/Demo/)
+* There are some materials at:  [CmA/Org](https://github.com/CommonAccord/Org/tree/master/Doc/01/Agt/Type/Web/Privacy) and [CmA.Org](http://commonaccord.org/index.php?action=list&file=/01/Agt/Type/Web/Privacy/).
+* We could start with an outline, and populate it with alternatives - [CmA.Org](http://www.commonaccord.org/index.php?action=source&file=./01/Agt/Type/Web/Privacy/Common/Form_T01_V01)
+* It ties in with, and can be addressed with the same methods as [patient Consents](http://commonaccord.org/index.php?action=list&file=/GenomicsAndHealth/REWG/Demo/)
 
 This is an experiment in making "law" like we make software - by opt-in and iteration. 
 
