@@ -4,7 +4,7 @@ It is easy to underestimate the importance of the issue, because so many people 
 
 
 The discussion can be catalyzed by working on a model privacy policy, in source format.  The idea is to create an immediately useful resource for companies (especially smaller ones) so they can pull and fork their privacy policies like they fork software.
-* Benefit from group knowledge, continuous improvement, etc.  The benefits of collaboration.
+* Benefit from group knowledge, continuous improvement, etc.
 * Dovetail the plethora of use-cases and legal regimes.
 * Create a target for the apposition of views of regulators, advocates and other constituencies.
 
