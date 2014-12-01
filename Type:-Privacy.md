@@ -1,6 +1,6 @@
 "Privacy" is a major issue.  In tech, privacy is shorthand for the management of personally identifiable information.  
 
-It is easy to underestimate the importance of the issue, because so many people are so casual about it.  But good practices and compliance are a significant concern for folks who deal with this kind of information.  Misunderstandings can get companies in trouble.  Laws and expectations differ and change rapidly.  Issues get "adjudicated" in the press.  Compliance is a major worry and inhibiting factor in medical research.  Not really something that a company can solve by itself.
+It is easy to underestimate the importance of the issue, because so many people are so casual about it.  But good practices and compliance are a significant concern for folks who deal with this kind of information.  Misunderstandings can get companies in trouble.  Laws and expectations differ and change rapidly.  Issues get "adjudicated" in the press.  Compliance is a major concern and inhibiting factor in medical research.  Not really something that a company can solve by itself.
 
 
 The discussion can be catalyzed by working on a model privacy policy, in source format.  The idea is to create an immediately useful resource for companies (especially smaller ones) so they can pull and fork their privacy policies like they fork software.
