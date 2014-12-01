@@ -16,6 +16,6 @@ As a start:
 * We could start with an outline, and populate it with alternatives - [CmA.Org](http://www.commonaccord.org/index.php?action=source&file=./01/Agt/Type/Web/Privacy/Common/Form_T01_V01)
 * It ties in with, and can be addressed with the same methods as [patient Consents](http://commonaccord.org/index.php?action=list&file=/GenomicsAndHealth/REWG/Demo/)
 
-This is an experiment in making "law" like we make software - by opt-in and iteration. 
+This is an experiment in making "law" like software is made - by opt-in, iteration, forking and merging. 
 
  
