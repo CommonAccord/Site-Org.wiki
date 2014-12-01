@@ -1,4 +1,4 @@
-"Privacy" is a major issue.  In tech it is shorthand for the management of personally identifiable information.  
+"Privacy" is a major issue.  In tech, privacy is shorthand for the management of personally identifiable information.  
 
 It is easy to underestimate the importance of the issue, because so many people are so casual about it.  But good practices and compliance are a significant concern for folks who deal with this kind of information.  Misunderstandings can get companies in trouble.  Laws and expectations differ and change rapidly.  Issues get "adjudicated" in the press.  Compliance is a major worry and inhibiting factor in medical research.  Not really something that a company can solve by itself.
 
