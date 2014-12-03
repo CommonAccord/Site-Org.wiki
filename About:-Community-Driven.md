@@ -1,8 +1,8 @@
 A general trend in the information age has been that decisions are no longer made here.  Whether it is the scaling of business, of government or of software, complexity and centralization mean that things that once were decided locally, by us, are now out of our grasp.  Decided elsewhere.  
 
-Whatever the merits of those deciders, they don't know us or our circumstances and may not have interests that are aligned with ours.  
+Whatever the merits of those making the decision, they don't know us or our circumstances and their interests may not be aligned with ours.
 
-Tools for resilient society should increase the ability to act locally.  To fork the source and run it independently.  Whether the source is legal materials, software code or a marketplace.  To adapt, reject, rework. 
+Tools for resilient society should increase the ability to act and decide locally.  To fork the code and run it independently.  Whether the source is legal materials, software code or marketplaces.  To adapt, reject, rework. Preserve diversity.  To give local arrangements formal expression.  
 
 To achieve this, the system must be simple, open, peer-to-peer.
 
