@@ -1,18 +1,17 @@
 The phrase may sound flip.  But it is supported by a solid observation:
 
-* The methods of open source software, notably those of communities run on git, <u>eliminate</u> the friction of scaling agreement from one to two to many many.  In infinite diversity, with full traceability. 
-* Inheritance (particularly multiple inheritance) allows an idea to be carried forward and reused, in its full complexity.
+* The methods of open source software <u>eliminate</u> the friction of scaling agreement from one to two to many.  In infinite diversity, with full traceability. 
+* Inheritance (particularly multiple inheritance) allows an idea to be carried forward and reused, carrying along with each use its full historic complexity.
 
-Git (and Github) allows the publication, iteration, documentation, collaboration of complex ideas expressed as text.
-While it will be objected that legal text is different than software source code, the objections don't withstand scrutiny.  Text is text.  Software engineers often work under confidentiality.  They sometimes have to make fiddly  changes.
+Git (and Github) allows the publication, iteration, documentation, collaboration of complex ideas.  It is mostly used for coding software.  But the tools are equally well suited to legal text.  It is objected that legal text is different than software source code, but the objections don't withstand scrutiny.
 
-The difference is mostly historical accident; lawyering was automated before lawyers were networked.
+The reason the law does not work with source is mostly historical accident; lawyering got automated before lawyers were networked.
 
-So, which agreements?  All of them.  
+So, which kinds of agreement?  All kinds.  
 
-* The my-form vs your-form game - where I have to waste time reviewing a document that says the same thing as a thousand other similar agreements, but in your words. Or you have to waste time on my form.
+* <i>Bring the parties to share agreement.</i> This is an answer to the my-form vs your-form game - where I have to waste time reviewing your document or you have to waste time reading mine.  We can short-cut that by starting with a shared form.  CommonAccord is a place to put that agreement and links lead you to it. 
 
-* The agreements that don't yet exist - or don't exist in robust form. Maybe we are operating in a field where there is not clear agreement on the rules.  A repository allows a community to hammer out a variety of documents.  For instance in the evolving field of privacy. 
+* <i>Bringing new agreement to the world.</i>  There are many agreements that don't yet exist - they involve changing areas of law or are subject to wide divergence of opinion.  Git and modularity are the fastest, most robust path to codification, and the process leaves a trail of knowledge that exposes the issues and links to the experts.  For instance in the evolving field of privacy. 
 
    
 
