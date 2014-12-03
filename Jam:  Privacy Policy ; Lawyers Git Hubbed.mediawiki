@@ -1,6 +1,7 @@
 * Why The World Needs Agreement on Privacy Policies
 ** Complex, evolving, etc.  blah, blah.
-
+** Help small businesses
+** Advance privacy transparent; advance the discussion
 * Plan
 ** Get Lawyers on Github
 ** Take a Piece
