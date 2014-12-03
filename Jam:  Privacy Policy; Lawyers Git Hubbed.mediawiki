@@ -14,3 +14,5 @@
 
 * Who
  
+* Resources:
+** [a relative link](other_file.md)
