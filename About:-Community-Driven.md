@@ -1,4 +1,4 @@
-A general trend in the information age has been that decisions are no longer made here.  Whether it is the scaling of business, of government or of software, the complexity and centralization means that things that were once decided locally, by us, are now out of our grasp.  Decided elsewhere.  
+A general trend in the information age has been that decisions are no longer made here.  Whether it is the scaling of business, of government or of software, complexity and centralization mean that things that once were decided locally, by us, are now out of our grasp.  Decided elsewhere.  
 
 Whatever the merits of those deciders, they don't know us or our circumstances and may not have interests that are aligned with ours.  
 
