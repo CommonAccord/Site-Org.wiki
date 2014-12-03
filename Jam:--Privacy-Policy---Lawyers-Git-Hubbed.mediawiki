@@ -1,0 +1,15 @@
+* Why The World Needs Agreement on Privacy Policies
+** Complex, evolving, etc.  blah, blah.
+
+* Plan
+** Get Lawyers on Github
+** Take a Piece
+*** Do a section
+*** Outline a whole
+*** Work on a Use-Case
+*** Fork into another language
+** Make a Pull Request
+** Build your Profile
+
+* Who
+ 
