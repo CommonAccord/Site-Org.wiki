@@ -1,4 +1,4 @@
-The landing page for the site is at [www.commonaccord.org/](http://www.commonaccord.org/)
+The landing page for the site is at [commonaccord.org](http://www.commonaccord.org/)
 
 The Global Alliance for Genomics and Health is working on a model patient consent form.  We show how that can be codified, making it possible to achieve [legal consistency and equivalence across different jurisdictions](http://www.commonaccord.org/index.php?action=list&file=/GenomicsAndHealth/REWG/Demo/).
 
