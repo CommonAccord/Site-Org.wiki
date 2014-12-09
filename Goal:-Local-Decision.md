@@ -1,4 +1,4 @@
-Perhaps the most wide-spread, and among the least recognized, ills of the modern era is that the decisions that effect us mostly get made far away. Improvements in manufacturing, commerce, government, and technology often have the effect of moving the decision-making elsewhere. 
+Perhaps the most widespread, and inadequately recognized, ills of the modern era is that the decisions that effect us mostly get made far away. Improvements in manufacturing, commerce, government, and technology often have the effect of moving the decision-making elsewhere. 
 
 While the universality of CommonAccord will likely drive centralization, it's simplicity can reduce centralization.  It is hard to see which of these two effects will predominate - and it may be that they cascade.  
 
