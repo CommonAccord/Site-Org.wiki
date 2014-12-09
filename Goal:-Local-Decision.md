@@ -2,11 +2,11 @@ Perhaps the most wide-spread, and among the least recognized, ills of the modern
 
 While the universality of CommonAccord will likely drive centralization, it's simplicity can reduce centralization.  It is hard to see which of these two effects will predominate - and it may be that they cascade.  
 
-Some, hoped-for, forms of decentralization include:
+Some, hoped-for forms of decentralization include:
 
 * We can make our own rules.  The "law commons" of David Bollier.
 * We can hold up our rules to others.  A conversation with Herbert Kawadza about "Ubuntu" (the original, not the software).
-* We on the front line can roll our own.  The unifying theme of CommonAccord is that I, as non-technical user, should be able to achieve my ends, efficiently.  This is related to the Stallman notion of free speech.  For non-programmers. The hubless nature of CommonAccord is consistent with blockchain ideas of independence. 
+* We on the front line can roll our own.  The unifying theme of CommonAccord is that I, as non-technical user, should be able to achieve my ends, efficiently.  I know the problem, I'll take responsibility for the solution.  Depending on others involves filters and delays that make my prize bull into bullion.  (Le Carre) This is related to the Stallman notion of free speech.  For non-programmers. The hubless nature of CommonAccord is consistent with blockchain ideas of independence. 
 
 
 
