@@ -3,5 +3,3 @@ This is intended as an overview of projects, a list of lists.  Projects now call
 *[[Jam:-Master-Privacy-Policy]]
 * [[Jam:-Startup]]
 * [[Jam:-Reps]]
-
-
