@@ -5,4 +5,5 @@
 * [[How: URL referencing]]
 * [[How: Data Model]]
 * [[Spec: Cmacc Tech Spec]]
+* [[How: Negotiation Ping Pong by git]]
 
