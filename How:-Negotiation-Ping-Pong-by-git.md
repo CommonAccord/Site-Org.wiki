@@ -1,0 +1,3 @@
+The ping-pong of exchange of drafts in negotiation obviously can change with git.  Instead of whole documents being exchanged and compared, it is possible to send only changes.  CommonAccord's data model allows this to be done as lists of key-values.
+
+Git also can do it.  Casey talks this through.  Warning, this is a very technical discussion.  http://coda.caseykuhlman.com/entries/2013/git-based-negotiations.html
