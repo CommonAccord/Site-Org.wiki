@@ -15,7 +15,7 @@ The source, of course, provides a target for pull requests by all concerned.  By
 
 This could accelerate the discussion so that we don't have to have trial (and editing) by media spectacle.  The companies would get a better resource for their policies, the community would have a way of conversing, and complex considerations could be dovetailed.
 
-This might also obviate the need for and improve on some kinds of legislation.  Open source more or less makes the poles of pair-based decision (click-wrap, signature) on the one hand and all-by-all (or all-by-them - legislation) into a continuum of one plus one plus ... many.   
+This might also obviate the need for and improve on some kinds of legislation.  Open source more or less makes the poles of pair-based decision (click-wrap, signature) on the one hand and all-by-all (or all-by-them - legislation) into a continuum - a recursive x = x + 1. 
 
 
 
