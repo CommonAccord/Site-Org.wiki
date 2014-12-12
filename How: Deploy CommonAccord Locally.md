@@ -1,0 +1,41 @@
+#Prerequisites
+
+Make sure you have these things installed on your system before trying to deploy CommonAccord.
+
+* Git
+* [Apache Web Server](http://httpd.apache.org/)
+
+#Clone the CommonAccord Repositoy
+
+    git clone https://github.com/CommonAccord/Org.git
+
+#Configure the Apache Web Server
+
+Unfortunately this can be different depending on what sort of system you're running on.
+
+Notes from Jim on Mac
+
+1. open System Preferences --> Sharing --> Web Sharing
+2. if there is no "Web Sharing" option, you have to activate it manually open Terminal and type:  sudo apachectl start
+3. type 'localhost' in your web browser: it should say "It Works!"
+
+## Activate PHP
+
+This can also differ by system.
+
+If there is PHP configuration info in `/etc/apache2/httpd.conf`, open that file and uncomment the following line:
+
+    LoadModule php5_module libexec/apache2/libphp5.so
+
+#Link the Org repository
+
+Find the directory from which Apache Web Server is serving files. On Ubuntu, this is `/var/www/html`.
+
+    cd /var/www/html
+    sudo ln -s /path/to/the/Org/repository commonaccord
+
+# Start the Server
+
+    sudo apachectl restart
+
+Go to your web-browser and load [http://localhost/commonaccord](http://localhost/commonaccord)
