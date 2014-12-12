@@ -1,5 +1,5 @@
 * [[How: Contribute]]
-* [[How: Instructions for installing an instance on your own server]]
+* [[How: Deploy CommonAccord Locally]]
 * [[How: To Use and Contribute, Lawyer version]]
 * [[How: Print]]
 * [[How: URL referencing]]
