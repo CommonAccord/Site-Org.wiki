@@ -6,3 +6,6 @@ We'll try to collect here some links to materials for startups.  Most of the lin
 http://commonaccord.org/index.php?action=source&file=./Boehmig/series-seed/preferred-stock-investment-agreement.md
 
 http://commonaccord.org/index.php?action=list&file=me/startup/acme/
+
+http://commonaccord.org/index.php?action=list&file=/NVCA/ (raw, come help)
+
