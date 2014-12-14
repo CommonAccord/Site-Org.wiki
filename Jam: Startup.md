@@ -8,7 +8,7 @@ We'll try to collect here some links to materials for startups.  Most of the lin
 
 [Startup in a Box](http://commonaccord.org/index.php?action=list&file=me/startup/acme/)
 
-[NVCA docs](http://commonaccord.org/index.php?action=list&file=/NVCA/ (raw, come help))
+[NVCA docs](http://commonaccord.org/index.php?action=list&file=/NVCA/) (raw, come help)
 
 
 
