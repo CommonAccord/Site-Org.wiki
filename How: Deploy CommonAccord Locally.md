@@ -41,6 +41,10 @@ Find the directory from which Apache Web Server is serving files. On Ubuntu, thi
     cd /var/www/html
     sudo ln -s /path/to/the/Org/repository commonaccord
 
+In Ubuntu, apache won't follow the symlink for permissions reasons. Change the owner of the apache process by modifying `apache2.conf`:
+
+    User <your_user_name>
+
 # Start the Server
 
     sudo apachectl restart
