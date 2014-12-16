@@ -4,6 +4,7 @@ Make sure you have these things installed on your system before trying to deploy
 
 * Git
 * [Apache Web Server](http://httpd.apache.org/)
+* PHP
 
 #Clone the CommonAccord Repositoy
 
