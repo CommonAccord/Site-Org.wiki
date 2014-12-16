@@ -28,6 +28,12 @@ If there is PHP configuration info in `/etc/apache2/httpd.conf`, open that file 
 
     LoadModule php5_module libexec/apache2/libphp5.so
 
+In Ubuntu, add the following to `/etc/apache2/mods-enabled/php.conf` so that inline PHP is recognized:
+
+    <FilesMatch ".+\.html$">
+        SetHandler application/x-httpd-php
+    </FilesMatch>
+
 #Link the Org repository
 
 Find the directory from which Apache Web Server is serving files. On Ubuntu, this is `/var/www/html`.
