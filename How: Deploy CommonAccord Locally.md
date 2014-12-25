@@ -38,7 +38,8 @@ In Ubuntu, add the following to `/etc/apache2/mods-enabled/php.conf` so that inl
 
 Find the directory from which Apache Web Server is serving files. 
 
-On Mac, this is '/Library/WebServer/Documents'
+On Mac, this is `/Library/WebServer/Documents`
+
 On Ubuntu, this is `/var/www/html`.
 
     cd /var/www/html
