@@ -54,3 +54,10 @@ In Ubuntu, apache won't follow the symlink for permissions reasons. Change the o
     sudo apachectl restart
 
 Go to your web-browser and load [http://localhost/commonaccord](http://localhost/commonaccord)
+
+#On Mac OSX - if problem of Permission
+
+If Mac says you don't have privileges:  http://coolestguidesontheplanet.com/forbidden-403-you-dont-have-permission-to-access-username-on-this-server/
+
+See also: https://discussions.apple.com/docs/DOC-3083
+
