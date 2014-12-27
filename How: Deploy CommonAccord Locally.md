@@ -28,6 +28,15 @@ If there is PHP configuration info in `/etc/apache2/httpd.conf`, open that file 
 
     LoadModule php5_module libexec/apache2/libphp5.so
 
+Then add the following FollowSymLinks option in the Documentroot section:
+
+    Options MultiViews FollowSymLinks
+
+Then change the owner of the apache process in the <Ifmodule unixd_module> section:
+
+    User <your_user_name>
+
+
 In Ubuntu, add the following to `/etc/apache2/mods-enabled/php.conf` so that inline PHP is recognized:
 
     <FilesMatch ".+\.html$">
