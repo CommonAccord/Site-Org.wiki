@@ -1,0 +1,11 @@
+===Goal:===
+You have text in a page, but nothing shows up on the Document view.
+
+===How:===
+
+Three things to check:
+
+# Is there a "Model.Root=something" in the name space of the file?  The "Document" view is started by "Model.Root=".  If you don't have a key called Model.Root either in the file itself or in a file that it includes (<b>w/o prefix</b>), then nothing will be rendered.  (It might be better if the app returned {Model.Root} when there is none.)
+# Does one of the =[Included_Files] point to a file that doesn't exist?  Typing error or someone moved the file.
+#* Check by going to the "Source" view and clicking on each of the included files. (And note that this is recursive.  So if one of the files you go to should show a Document in its view, but doesn't, then check out its includes.) 
+# Circular reference among key/values.  Something like a={b}  b={a}
