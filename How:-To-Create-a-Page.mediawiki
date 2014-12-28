@@ -1,9 +1,6 @@
-# Your Goal: 
-
-make a new page in your repo
-
-# How: 
-
+===Your Goal:=== 
+Make a new page in your repo
+===How:===
 There are two ways: 
 
 # Locally
