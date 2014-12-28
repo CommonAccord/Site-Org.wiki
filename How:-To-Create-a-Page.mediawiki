@@ -5,7 +5,7 @@ There are two ways:
 
 # Locally
 ## Using a text editor, create a new file.  You can continue to work with the editor (a good approach if you are going to do search and replace and other functions that the browser doesn't do).
-## Save the doc in the /Org/Doc directory (on Mac `/users/<username>/Documents/Org/Doc`)
+## Save the doc in the /Org/Doc directory (on Mac /users/<username>/Documents/Org/Doc)
 ## Then change the privileges on the file so that you can edit it via the browser.
 #** (Mac) Using Terminal from the directory where your docs are (/Doc/) 
 #** "chmod -R a+rw" (or? "chmod -R a+rw *")
