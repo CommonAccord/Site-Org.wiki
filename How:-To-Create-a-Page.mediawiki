@@ -10,7 +10,7 @@ There are two ways:
 #** "chmod -R a+rw" (or? "chmod -R a+rw *")
 # On GitHub:
 ## In /Doc/  navigate to the folder where you want a file and click the "+" sign to the right of the folder name.  Add your file.  You can work on GitHub.
-## If you want to work locally, you will need to change privileges, per 1.2. 
+## If you want to work locally, you will need to change privileges, per 1.ii. 
  
 
  
