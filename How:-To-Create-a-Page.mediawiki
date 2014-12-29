@@ -17,6 +17,7 @@ There are two ways:
 In order to understand the logic of the CommonAccord docs, you can create the following file:
 >>
 
+<<
 Model.Root={TestDoc}
 
 TestDoc={Test.Start}:<br>{Test.Finish}
@@ -24,16 +25,11 @@ TestDoc={Test.Start}:<br>{Test.Finish}
 Test.Start=This is a test
 
 Test.Finish=Hello World  
- 
-<<
 
  Such file should allow you to display the following:
 >>
 
+<<
 This is a test:
 
 Hello World
-
-<<
-
- 
