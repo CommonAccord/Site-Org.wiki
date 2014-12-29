@@ -12,7 +12,19 @@ There are two ways:
 # On GitHub:
 ## In /Doc/  navigate to the folder where you want a file and click the "+" sign to the right of the folder name.  Add your file.  You can work on GitHub.
 ## If you want to work locally, you will need to change privileges, per 1.ii. 
+# Hello World
+
+In order to understand the logic of the CommonAccord docs, you can create the following file:
+>>
+
+Model.Root={TestDoc}
+
+TestDoc={Test.Start}:<br>{Test.Finish}
+
+Test.Start=This is a test
+Test.Finish=Hello World  
  
+<<
 
  
  
