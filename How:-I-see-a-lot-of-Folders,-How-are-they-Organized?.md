@@ -6,4 +6,4 @@ So ... how are things organized?  Not very well.  They currently reflect a lot o
 1. /me/ is miscellaneous stuff.  A good place to put things while you are figuring them out.
 1. /core/... is @hazardj's earliest attempt at a kernel.  Still has all the persons (/core/id/..), the places (core/at/..), and some things (/core/re/...).  
 
-  
+When we have separated the code from the content - an immediate goal - the folders can also be handled as repos, so you can mount and unmount legal portfolios and solutions.  
