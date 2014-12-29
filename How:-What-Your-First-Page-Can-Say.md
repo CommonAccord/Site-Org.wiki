@@ -1,4 +1,4 @@
-Try:
+Try the following (copy from edit or raw view):
 
 # First Page:
 
