@@ -27,5 +27,13 @@ Test.Finish=Hello World
  
 <<
 
- 
+ Such file should allow you to display the following:
+>>
+
+This is a test:
+
+Hello World
+
+<<
+
  
