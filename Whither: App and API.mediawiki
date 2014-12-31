@@ -12,9 +12,10 @@ So - work on API - this means what?  Rewriting the parser?  Expanding it?
 
 "The" parser (or compatible ones) will likely be used in a lot of places, including in apps, on the blockchain, in websites (let's get GitHub to add a button!), as a graph query.    
 
-The parser currently handles stuff like render, edit, show the file, show the list of files.  It doesn't:
+The parser currently handles stuff like render, edit, show the file, show the list of files.  It doesn't (and maybe shouldn't):
 # Create, rename, move, delete.
 # Render in a rich view - with metadata relating to the structure of the rendering.  (This was a powerful aspect of an earlier implementation.)
+# Give lists of key/values that are included in the rendering, list of k/vs that are nearby by not included, etc.
 # Have some new features that are consistent with the model that will be useful, e.g. deprefixing (Buyer.=Licensor.[Prior_Deal]), overriding list references ([Acme_Inc]=[Quake_Inc]), perhaps relative include links (Misc.=[.Sec/Misc.md], or make relative the default and require a leading / for root).
 
  
