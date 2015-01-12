@@ -1,4 +1,4 @@
-So, DrWash and posse have done some really interesting work.
+So, @DrWasho and posse at @OpenBazaar have done some really interesting work.
 
 https://drwasho.github.io/OB-Commond-Accord/
 
