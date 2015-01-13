@@ -1,7 +1,7 @@
 Following up on a call today with a software and systems developer of wide reputation, a note on an important design decision, an area for progress, conversation, thought:
 
 
-=== Conditionality and other functions beyond inheritance: 
+### Conditionality and other functions beyond inheritance: 
 
 Question posed:  Will inheritance be an adequate model for all that one wants to do, or do we need if/then, while, etc., and math (spreadsheet functions and the like)?
 
