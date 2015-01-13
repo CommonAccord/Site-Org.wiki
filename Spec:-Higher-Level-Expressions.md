@@ -3,7 +3,7 @@ Following up on a call today with a software and systems developer of wide reput
 
 ### Conditionality and other functions beyond inheritance: 
 
-Question posed:  Will inheritance be an adequate model for all that one wants to do, or do we need if/then, while, etc., and math (spreadsheet functions and the like)?
+Question posed:  Will inheritance be an adequate model for all that one wants to do.  Don't we need if/then, while, etc.?  And, while on the subject, what about math, spreadsheet functions and the like?
 
 My sense is that a great deal can be done (I have done a great deal) with a pure inheritance model, and there is virtue in (i) simplicity and (ii) log-like traceability of the pure substitution model.  
 
