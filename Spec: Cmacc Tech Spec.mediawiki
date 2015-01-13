@@ -1,7 +1,7 @@
 Cmacc is system of lists that organize strings of text and other data into objects.  An important use is to eliminate the need for "documents" by storing their components and rendering a document "view" on demand. 
 
 # "List" is an ordered list of "Pairs."
-# "Pair" is a pair of Key/Values.
+# "Pair" is a Key/Value pair.
 #* The Value can be a string of text OR the identifier of another List.
 #* e.g. Price=$500.00
 #* e.g. Seller.=[Acme_Inc]
