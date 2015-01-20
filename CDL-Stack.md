@@ -10,9 +10,9 @@ The layers of transacting can be understood as:
 1. [Bespoke Dispute Resolution](https://docs.google.com/a/commonaccord.com/document/d/1KifyQA5gXkcN1o_rODB5Ru1vsAxTEzhiRX-uGzUL5LA/edit)
 1. Conventional legal infrastructure of courts, agencies and legislatures
 
-After the second two layers, which define “normal” performance, each layer handles bugs thrown by the previous layer.  Bugs move down.  Feedback and improvement will move edge-cases further up the stack, where execution is more efficient than the layer below.
+After the second two layers, which define “normal” performance, each layer handles bugs thrown by the previous layer.  Bugs move down.  Feedback and improvement will move edge-cases back up the stack, where execution is more efficient than the layer below.
 
-There is much to be said about each layer.  CommonAccord addresses the first layer.  The blockchain intersects with the first layer and can profoundly change the second layer.  The combination can profoundly impact the rest.
+CommonAccord addresses the first layer.  The blockchain intersects with the first layer and can profoundly change the second layer.  The combination can profoundly impact the rest.
 
 
 
