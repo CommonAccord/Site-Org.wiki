@@ -5,7 +5,7 @@ In [a piece](https://docs.google.com/a/commonaccord.com/document/d/1eizIqpx_ni8K
 The layers of transacting can be understood as:
 
 1. [Planning - Making "Yes" Most Meaningful](http://commonaccord.org/index.php?action=source&file=./about/Stack/Planning_Layer.md)
-1. [Automatic Performance - The Democratizing Effect of the Blockchain](https://docs.google.com/a/commonaccord.com/document/d/1vOXbAXI5Ud4n7K_PWy7rgnIPjmtcVeLkxdgk-Iq3Svc/edit)
+1. [Automatic Performance - The Democratizing Effect of the Blockchain](http://commonaccord.org/index.php?action=source&file=./about/Stack/Performance_Layer.md)
 1. Reputation
 1. [Bespoke Dispute Resolution](http://commonaccord.org/index.php?action=source&file=./about/Stack/Dispute_Layer.md)
 1. Conventional legal infrastructure of courts, agencies and legislatures
