@@ -4,10 +4,10 @@ In [a piece](https://docs.google.com/a/commonaccord.com/document/d/1eizIqpx_ni8K
 
 The layers of transacting can be understood as:
 
-1. [Planning - Making "Yes" Most Meaningful](https://docs.google.com/a/commonaccord.com/document/d/1S_Sx5Z138ye_pGAo8nmDIXJXF-15lWuMl8uuZkNUwMc/edit)
+1. [Planning - Making "Yes" Most Meaningful](http://commonaccord.org/index.php?action=source&file=./about/Stack/Planning_Layer.md)
 1. [Automatic Performance - The Democratizing Effect of the Blockchain](https://docs.google.com/a/commonaccord.com/document/d/1vOXbAXI5Ud4n7K_PWy7rgnIPjmtcVeLkxdgk-Iq3Svc/edit)
 1. Reputation
-1. [Bespoke Dispute Resolution](https://docs.google.com/a/commonaccord.com/document/d/1KifyQA5gXkcN1o_rODB5Ru1vsAxTEzhiRX-uGzUL5LA/edit)
+1. [Bespoke Dispute Resolution](http://commonaccord.org/index.php?action=source&file=./about/Stack/Dispute_Layer.md)
 1. Conventional legal infrastructure of courts, agencies and legislatures
 
 After the first two layers, which define “normal” performance, each layer handles bugs thrown by the previous layer.  Bugs move down.  Feedback and improvement will move edge-cases back up the stack, where execution is more efficient than the layer below.
