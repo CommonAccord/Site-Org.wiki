@@ -1,6 +1,6 @@
 ### The Stack - Layers of Law
 
-In [a piece](https://docs.google.com/a/commonaccord.com/document/d/1eizIqpx_ni8KaGkk3bVKvBBDoRy2eTEtvPHE0hiar7c/edit) regarding the relationship between the technology of the blockchain and society, the legal interface, I articulated a layered stack.  This piece expands that idea. 
+[A piece](https://docs.google.com/a/commonaccord.com/document/d/1eizIqpx_ni8KaGkk3bVKvBBDoRy2eTEtvPHE0hiar7c/edit) regarding the relationship between the technology of the blockchain and society, the legal interface, articulates a layered stack.  This piece expands that idea. 
 
 The [layers of transacting](http://commonaccord.org/index.php?action=source&file=./about/Stack/Stack.md) can be understood as:
 
