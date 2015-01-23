@@ -9,7 +9,7 @@ At bottom a few links to other lists.
 <table rules='rows'>
 <tr><tt>Main List</tt><tt></tt></tr>
 
-<tr><td><b>University Research Related</b></td><td>[[About:Proposal_Support_BrownU]]</td></tr>
+<tr><td><b>University Research Related</b></td><td></td></tr>
 <tr><td>http://www.brown.edu/research/policies-and-compliance</td><td></td></tr>
 <tr><td>http://www.cctec.cornell.edu/forms/index.php</td><td>Cornell Tech Transfer folks</td></tr>
 <tr><td>http://research.ucdavis.edu/f/f</td><td></td></tr>
