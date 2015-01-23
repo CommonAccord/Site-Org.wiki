@@ -8,9 +8,6 @@ The ideal for legal forms is that they be unrestricted, curated and rated, with 
 
 At bottom a few links to other lists.
 
-==University Research==
-A high-resolution reflection of the problem:  [[http://otl.stanford.edu/documents/attyletter.pdf Stanford OTL letter to attorneys working with the office]].
-
 <table rules='rows'>
 <tr><tt>Main List</tt><tt></tt></tr>
 
