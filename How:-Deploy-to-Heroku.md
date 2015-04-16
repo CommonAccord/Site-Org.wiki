@@ -1,3 +1,6 @@
+THERE IS AN EASIER METHOD - YOU CAN SET UP PULLS FROM A GITHUB ACCOUNT.  from the Dashboard of Heroku, go to the application, then Deploy, then "Manual Deploy".  Seems to work great.
+
+
 CREATE AN ACCOUNT ON HEROKU
 
 heroku.com
