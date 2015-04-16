@@ -1,3 +1,5 @@
+#Preliminary - Heroku hosting.  If you want to deploy the site on Heroku (which is pretty simple), in the way that we have done it, then you will need for the site to be in a folder called php-getting-started. 
+
 #Prerequisites
 
 Make sure you have these things installed on your system before trying to deploy CommonAccord.
