@@ -6,8 +6,9 @@ Make sure you have these things installed on your system before trying to deploy
 * [Apache Web Server](http://httpd.apache.org/)
 * PHP
 
-#Clone the CommonAccord Repositoy
+#Clone the CommonAccord Repository
 
+## From the folder where you want the web application:
     git clone https://github.com/CommonAccord/Org.git
 
 #Configure the Apache Web Server
