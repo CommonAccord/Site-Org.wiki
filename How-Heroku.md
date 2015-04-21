@@ -12,7 +12,7 @@ Make your own CommonAccord:
 
 	enable Automatic Deploys
 
-On GitHub, change two files so that your "GitHub" links on CommonAcccord pages go to the right place.  The file "source.php" and "list.php" both have links in them that read "<a href=https://github.com/CommonAccord/Org/blob/master/Doc/$rootdir[dirname]/$filenameX>GitHub</a>".  Change the "CommonAccord/Org/ part so that it points at your fork on GitHub.  
+On GitHub, change two files so that your "GitHub" links on CommonAcccord pages go to the right place.  The file "source.php" and "list.php" both have links in them that read `"<a href=https://github.com/CommonAccord/Org/blob/master/Doc/$rootdir[dirname]/$filenameX>GitHub</a>"`.  Change the "CommonAccord/Org/ part so that it points at your fork on GitHub.  
 
 
 Edit your own CommonAccord:
