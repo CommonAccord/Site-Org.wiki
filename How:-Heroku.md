@@ -1,4 +1,4 @@
-Make your own CommonAccord.  There are currently a few subdomains, including www.mit.commonaccord.org, www.startup.commonaccord.org, fr.commonaccord.org.  
+Make your own CommonAccord.  There are currently a few subdomains, including www.mit.commonaccord.org, www.startup.commonaccord.org, www.fr.commonaccord.org.  
 
 Fork your own and dig in:
 
