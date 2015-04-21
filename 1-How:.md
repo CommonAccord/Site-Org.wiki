@@ -1,6 +1,7 @@
 This list is maintained by hand.  A better list may be by typing in "How:" into the search box on the right.
 
 * [[How: Contribute]]
+* [[How: Heroku]]
 * [[How: Deploy CommonAccord Locally]]
 * [[How: To Use and Contribute, Lawyer version]]
 * [[How: Data Model]]
