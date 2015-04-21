@@ -10,7 +10,7 @@ Make your own CommonAccord:
 
         connect the Heroku app to your GitHub fork
 
-	enable Automatic Deploys
+	 enable Automatic Deploys
 
      On GitHub, change two files so that your "GitHub" links on CommonAcccord pages go to the right place.  The file "source.php" and "list.php" both have links in them that read 
 
