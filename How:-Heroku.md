@@ -23,4 +23,12 @@ Fork your own and dig in:
 
     Edit your own CommonAccord:
 
-         From the app:  make the changes, then save them by clicking on the GitHub link, then click  
+         From the app:  make the changes, then save them by
+ 
+                 copying the text (not the whole page)
+ 
+                 clicking on the "Edit in GitHub" link
+
+                 pasting the text into the GitHub text window
+
+                 saving in GitHub. 
