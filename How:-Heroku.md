@@ -1,5 +1,7 @@
 Make your own CommonAccord.  There are currently a few subdomains, including www.mit.commonaccord.org, www.startup.commonaccord.org, www.fr.commonaccord.org.  
 
+[[How:-Heroku-by-MChan]]
+
 Fork your own and dig in:
 
      Fork on GitHub the repo at commonaccord.org or any of the other subsites such as startup.commonaccord.org.
