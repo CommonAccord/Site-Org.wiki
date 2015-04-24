@@ -2,7 +2,7 @@
 
 For rest of procedure, see: [[How:-Heroku]]
 
-https://github.com/mcchan1
+https://github.com/mcchan1 :
 
 As a newbie to heroku...
 
