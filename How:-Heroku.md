@@ -4,7 +4,7 @@ Fork your own and dig in:
 
      Fork on GitHub the repo at commonaccord.org or any of the other subsites such as startup.commonaccord.org.
 
-     Open an account at Heroku.  
+     Open an account at Heroku.  [[How:-Heroku-by-MChan]]
 
      Create an app at Heroku for your CommonAccord app.
 
