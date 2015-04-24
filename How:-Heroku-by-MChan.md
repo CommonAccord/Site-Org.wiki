@@ -1,5 +1,6 @@
 (Hazardj: Great that MChan has piloted this.  I think you don't need to do this step of picking a language.  My understanding is that when Heroku "Deploys" from the GitHub repo, it notices that the app looks like PHP and does the housekeeping.) 
 
+For rest of procedure, see: [[How:-Heroku]]
 
 https://github.com/mcchan1
 
