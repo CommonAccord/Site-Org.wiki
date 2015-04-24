@@ -1,12 +1,13 @@
-As a newbie to heroku...
+(Hazardj: Great that MChan has piloted this.  I think you don't need to do this step of picking a language.  My understanding is that when Heroku "Deploys" from the GitHub repo, it notices that the app looks like PHP and does the housekeeping.) 
+
 
 https://github.com/mcchan1
+
+As a newbie to heroku...
 
 Deployment
 
 Go the devcenter at Heroku and choose a language that you can work in (I chose Python).  
-
-(Hazardj: Great that MChan has piloted this.  I think you don't need to do this step of picking a language.  My understanding is that when Heroku "Deploys" from the GitHub repo, it notices that the app looks like PHP and does the housekeeping.) 
 
 https://devcenter.heroku.com/articles/getting-started-with-python#introduction.
 
