@@ -4,7 +4,7 @@ Make your own CommonAccord.  There are currently a few subdomains, including www
 
 Fork your own and dig in:
 
-     Fork on GitHub the repo at commonaccord.org or any of the other subsites such as startup.commonaccord.org.
+     Fork on GitHub the repo at commonaccord.org or any of the other subsites.  If you want to start pretty clean, use [www.github.com/commonaccord/Bare].
 
      Open an account at Heroku.  [[How:-Heroku-by-MChan]]
 
@@ -16,14 +16,22 @@ Fork your own and dig in:
 
 	 enable Automatic Deploys
 
-     On GitHub, change two files so that your "GitHub" links on CommonAcccord pages go to the right place.  The file "source.php" and "list.php" both have links in them that read 
+     On GitHub, change a variable so that your "GitHub" links on CommonAcccord pages go to the right place.  The file "cmacc_helpers.php" has a variable that reads: 
 
-     `"<a href=https://github.com/CommonAccord/Org/blob/master/Doc/$rootdir[dirname]/$filenameX>GitHub</a>"`
+NEW:
 
-    Change the "CommonAccord/Org/ part so that it points at your fork on GitHub.  
+  $GitHubRepo="commonaccord/Bare";
+
+    Change the "commonaccord/Bare/ part so that it points at your fork on GitHub.  
 
 
     Edit your own CommonAccord:
+
+         On Github:
+
+            From the Edit in GitHub link, make the changes.  
+            Save
+            Heroku will automatically update if you enabled Automatic Deploys. (It seems to take about a minute or two for Heroku to do its work.)
 
          From the app:  make the changes, then save them by
  
