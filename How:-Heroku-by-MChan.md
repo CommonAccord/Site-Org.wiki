@@ -14,7 +14,7 @@ https://devcenter.heroku.com/articles/getting-started-with-python#introduction.
 
 NOTE: I was confused at first on whether to use the language of the code I was forking in Github vs one where I already had installed all the tools. I used Python as I knew I already had the tools, such as virtualenv, already installed on my computer and I've worked in Python before.
 
-Once the app is deployed. If you did not assign a name at deployment, Heroku will assign a random name, such as "peaceful-fjord-4951" which will have the web address https://peaceful-fjord-4951.herokuapp.com
+Once the app is deployed. If you did not assign a name at deployment (on the command line: $heroku create name-blah-blah), Heroku will assign a random name, such as "peaceful-fjord-4951" which will have the web address https://peaceful-fjord-4951.herokuapp.com
 
 Go to the Heroku dashboard and the name of your app should appear.
 
