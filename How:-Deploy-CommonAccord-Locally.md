@@ -9,6 +9,7 @@ For a Mac user - and probably the same for a PC user - the easiest way is to ins
 * Open browser to http://localhost:8888/
 * If you had the same luck as me, then the whole thing is ready to go.  10 minutes.  
 
+.
 
 ==The rest, below, is the prior best (and only mediocre) shot at it.  Still there bz might be useful.  And the git part is the same.
   
