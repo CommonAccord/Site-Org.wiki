@@ -1,5 +1,19 @@
 #Prerequisites
 
+For a Mac user - and probably the same for a PC user - the easiest way is to install a package that has all the software needed to run the site.  This is called MAMP.  It can also be uninstalled by just removing it from your Applications folder.
+
+* Download MAMP from here: https://www.mamp.info/en/
+* Install like this - pretty much download, click the package, follow instructions, launch the server. https://documentation.mamp.info/en/documentation/mamp/
+* If that goes well and you get the MAMP home page, then ...
+* Copy a CommonAccord repo - for instance by cloning via git (see below) into /Applications/MAMP/htdocs 
+* Open browser to http://localhost:8888/
+* If you had the same luck as me, then the whole thing is ready to go.  10 minutes.  
+
+
+==The rest, below, is the prior best (and only mediocre) shot at it.  Still there bz might be useful.  And the git part is the same.
+  
+
+
 Make sure you have these things installed on your system before trying to deploy CommonAccord.
 
 * Git
