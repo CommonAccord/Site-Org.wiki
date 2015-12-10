@@ -9,6 +9,12 @@ For a Mac user - and probably the same for a PC user - the easiest way is to ins
 * Open browser to http://localhost:8888/
 * If you had the same luck as me, then the whole thing is ready to go.  10 minutes.  
 
+#Clone the CommonAccord Repository
+
+From the folder where you want the web application:
+
+    git clone https://github.com/CommonAccord/Cmacc-Org.git
+
 .
 
 ==The rest, below, is the prior best (and only mediocre) shot at it.  Still there bz might be useful.  And the git part is the same.
@@ -25,7 +31,7 @@ Make sure you have these things installed on your system before trying to deploy
 
 From the folder where you want the web application:
 
-    git clone https://github.com/CommonAccord/Org.git
+    git clone https://github.com/CommonAccord/Cmacc-Org.git
 
 #Configure the Apache Web Server
 
