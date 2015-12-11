@@ -33,6 +33,8 @@ From the folder where you want the web application:
 
     git clone https://github.com/CommonAccord/Cmacc-Org.git
 
+Or go to https://github.com/CommonAccord/Cmacc-Org and do one of the choices, such as "Download Zip".  
+
 #Configure the Apache Web Server
 
 Unfortunately this can be different depending on what sort of system you're running on.
